@@ -2,6 +2,6 @@
 
 # User Personas
 ## User
-This is a test.
+### This is a test.
 ## Restaurant
 ## Administrator
